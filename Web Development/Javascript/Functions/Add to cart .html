@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Shopping Store</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f5f7;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 8%;
+      background: #ffffff;
+      box-shadow: 0 2px 10px #00000012;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      color: #2563eb;
+    }
+
+    .cart-btn {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    /* Product Card */
+    .container {
+      display: flex;
+      justify-content: center;
+      padding: 60px 20px;
+    }
+
+    .card {
+      width: 300px;
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px #00000015;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: #2563eb;
+      font-size: 21px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+    #m{
+      width: 40px;
+      border: 2px solid;
+      border-radius: 5px;
+      margin-left: 75px;
+      height: 40px;
+    }
+    #p{
+      width: 40px;
+      border: 2px solid;
+      border-radius: 5px;
+      height: 40px;
+    }
+
+    .add-btn {
+      width: 100%;
+      padding: 12px;
+      background: #111827;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .add-btn:hover {
+      background: #2563eb;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">MyStore.</div>
+    <button class="cart-btn">
+      Cart (<span id="cart-count">0</span>)
+    </button>
+  </nav>
+
+  <!-- Product Card -->
+  <div class="container">
+    <div class="card">
+      <img
+        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+        alt="Red Nike-style sneaker"
+      />
+
+      <div class="card-content">
+        <h2>Stylish Shoes</h2>
+        <p class="price">Rs. 2,500</p>
+        <button onclick="minus()" id="m">-</button>
+        <span id="zero">0</span>
+        <button onclick="plus()" id="p">+</button><br><br>
+        <p class="price" id="tp">Rs. 0</p>
+        <button class="add-btn" onclick="addToCart()">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+  
+
+  <script>
+    let Count = 0;
+    let quantity = 0;
+    let price = 2500;
+
+    function addToCart() {
+      Count++;
+      document.getElementById("cart-count").innerHTML = Count;
+    }
+    
+    function plus() {
+      quantity++;
+      document.getElementById('zero').innerHTML = quantity;
+      let tp = quantity * price;
+      document.getElementById('tp').innerHTML = "Rs." + tp;
+    }
+    
+     function minus() {
+      
+      
+      if (quantity > 0 ) {
+        quantity--;
+        document.getElementById('zero').innerHTML = quantity;
+      }
+    }
+    function pri() {
+      
+    }
+  </script>
+
+</body>
+</html>
+
+</body>
+</html>

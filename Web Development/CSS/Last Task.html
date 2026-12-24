@@ -1,0 +1,964 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Watch World | Luxury Timepieces</title>
+
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/9413/9413719.png">
+
+    <style>
+        /* =========================
+           GENERAL STYLING
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        :root {
+            --gold: #c9a227;
+            --dark: #0d0d0d;
+            --card: #161616;
+            --white: #ffffff;
+            --gray: #bbbbbb;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        textarea {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        .watch-navbar {
+            min-height: 80px;
+            width: 100%;
+            background: #080808;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 15px 5%;
+            border-bottom: 1px solid #292929;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            white-space: nowrap;
+        }
+
+        .logo span {
+            color: var(--gold);
+            margin-right: 5px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--gray);
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--gold);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .search {
+            color: white;
+            font-size: 25px;
+        }
+
+        .shop {
+            background: var(--gold);
+            color: #111;
+            padding: 12px 20px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+            white-space: nowrap;
+        }
+
+        .shop:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+
+        /* =========================
+           HERO SECTION
+        ========================= */
+
+        .hero {
+            position: relative;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 80px 20px;
+            background:
+                linear-gradient(rgba(0,0,0,0.60), rgba(0,0,0,0.75)),
+                url("https://www.luxurybazaar.com/grey-market/wp-content/uploads/2025/06/TOP_TEN_WATCHES_61542.jpg")
+                center / cover no-repeat;
+        }
+
+        .hero-content {
+            width: 100%;
+            max-width: 850px;
+        }
+
+        .hero-content .subtitle {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            color: var(--gold);
+            font-size: clamp(32px, 5vw, 60px);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #eeeeee;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: var(--gold);
+            color: #111;
+            border: 2px solid var(--gold);
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 28px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: white;
+            border-color: white;
+            transform: translateY(-4px);
+        }
+
+        /* =========================
+           SECTION HEADINGS
+        ========================= */
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            color: var(--gold);
+            font-size: clamp(27px, 4vw, 36px);
+            margin-bottom: 12px;
+        }
+
+        .section-heading p {
+            color: var(--gray);
+            line-height: 1.7;
+            padding: 0 15px;
+        }
+
+        /* =========================
+           ABOUT SECTION
+        ========================= */
+
+        .about {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 55px;
+            padding: 90px 7%;
+        }
+
+        .about-image {
+            flex: 1;
+            max-width: 500px;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 18px;
+            border: 1px solid #333;
+        }
+
+        .about-content {
+            flex: 1;
+            max-width: 550px;
+        }
+
+        .about-content h2 {
+            color: var(--gold);
+            font-size: clamp(26px, 3vw, 36px);
+            margin-bottom: 20px;
+        }
+
+        .about-content h3 {
+            color: white;
+            font-size: 19px;
+            margin-bottom: 15px;
+        }
+
+        .about-content p {
+            color: var(--gray);
+            line-height: 1.9;
+            margin-bottom: 15px;
+        }
+
+        /* =========================
+           COLLECTION SECTION
+        ========================= */
+
+        .collection {
+            padding: 80px 5%;
+            background: #101010;
+        }
+
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .watch-card {
+            background: var(--card);
+            border: 1px solid #292929;
+            border-radius: 12px;
+            overflow: hidden;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .watch-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold);
+            box-shadow: 0 12px 30px rgba(201,162,39,0.12);
+        }
+
+        .watch-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .watch-card h3 {
+            color: var(--gold);
+            font-size: 20px;
+            padding: 20px 10px 10px;
+        }
+
+        .watch-card p {
+            color: var(--gray);
+            font-size: 14px;
+            line-height: 1.7;
+            padding: 0 15px 22px;
+        }
+
+        /* =========================
+           CONTACT SECTION
+        ========================= */
+
+        .contact {
+            padding: 85px 6%;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 45px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .contact-box {
+            background: #151515;
+            border: 1px solid #292929;
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .contact-box h3 {
+            color: var(--gold);
+            font-size: 24px;
+            margin-bottom: 25px;
+        }
+
+        .contact-info p {
+            color: var(--gray);
+            margin-bottom: 22px;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-info strong {
+            color: white;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 16px;
+            background: #202020;
+            color: white;
+            border: 1px solid #383838;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .contact-form textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            padding: 13px 25px;
+            border: 2px solid var(--gold);
+            border-radius: 25px;
+            background: var(--gold);
+            color: #111;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .contact-form button:hover {
+            background: transparent;
+            color: white;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+            background: #080808;
+            padding: 45px 20px 20px;
+            text-align: center;
+            border-top: 1px solid #292929;
+        }
+
+        .footer h2 {
+            color: var(--gold);
+            font-size: 28px;
+            letter-spacing: 4px;
+            margin-bottom: 12px;
+        }
+
+        .footer p {
+            color: var(--gray);
+            line-height: 1.8;
+        }
+
+        .footer-bottom {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #292929;
+        }
+
+        .footer-bottom p {
+            font-size: 13px;
+        }
+
+        /* =========================
+           TABLET RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 992px) {
+
+            .watch-navbar {
+                padding: 18px 3%;
+                gap: 15px;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            .nav-links {
+                gap: 16px;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
+            .nav-actions {
+                gap: 10px;
+            }
+
+            .shop {
+                padding: 10px 13px;
+            }
+
+            .collection-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 22px;
+            }
+
+            .about {
+                gap: 30px;
+                padding: 70px 5%;
+            }
+
+            .about-image img {
+                height: 300px;
+            }
+
+            .contact-grid {
+                gap: 25px;
+            }
+        }
+
+        /* =========================
+           MOBILE RESPONSIVENESS
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .watch-navbar {
+                position: sticky;
+                min-height: auto;
+                padding: 15px;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                gap: 12px;
+            }
+
+            .logo {
+                font-size: 18px;
+                letter-spacing: 1px;
+            }
+
+            .nav-links {
+                order: 3;
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 15px 22px;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
+            .nav-actions {
+                gap: 10px;
+            }
+
+            .search {
+                font-size: 20px;
+            }
+
+            .shop {
+                font-size: 12px;
+                padding: 9px 12px;
+            }
+
+            /* Hero */
+
+            .hero {
+                min-height: 460px;
+                padding: 60px 18px;
+                background-position: center;
+            }
+
+            .hero-content .subtitle {
+                font-size: 11px;
+                letter-spacing: 2px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .btn {
+                padding: 12px 22px;
+                font-size: 13px;
+            }
+
+            /* About */
+
+            .about {
+                flex-direction: column;
+                gap: 30px;
+                padding: 55px 20px;
+            }
+
+            .about-image,
+            .about-content {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .about-image img {
+                height: 260px;
+            }
+
+            .about-content {
+                text-align: center;
+            }
+
+            .about-content h2 {
+                font-size: 27px;
+            }
+
+            .about-content h3 {
+                font-size: 17px;
+            }
+
+            .about-content p {
+                font-size: 14px;
+            }
+
+            /* Collection */
+
+            .collection {
+                padding: 60px 15px;
+            }
+
+            .section-heading {
+                margin-bottom: 30px;
+            }
+
+            .collection-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 14px;
+            }
+
+            .watch-card img {
+                height: 150px;
+            }
+
+            .watch-card h3 {
+                font-size: 16px;
+                padding: 15px 5px 8px;
+            }
+
+            .watch-card p {
+                font-size: 12px;
+                padding: 0 9px 18px;
+            }
+
+            /* Contact */
+
+            .contact {
+                padding: 60px 15px;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .contact-box {
+                padding: 22px 17px;
+            }
+
+            .contact-box h3 {
+                font-size: 21px;
+            }
+
+            /* Footer */
+
+            .footer {
+                padding: 35px 15px 20px;
+            }
+
+            .footer h2 {
+                font-size: 24px;
+            }
+        }
+
+        /* =========================
+           EXTRA SMALL SCREENS
+        ========================= */
+
+        @media (max-width: 360px) {
+
+            .logo {
+                font-size: 16px;
+            }
+
+            .search {
+                display: none;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .collection-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .watch-card img {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="watch-navbar">
+
+        <a href="#home" class="logo">
+            <span>⌚</span> Watch World
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="#collection" class="search" aria-label="Search collection">⌕</a>
+            <a href="#collection" class="shop">Shop Now</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="subtitle">Discover Timeless Elegance</p>
+
+            <h1>Where Time Meets Luxury</h1>
+
+            <p>
+                Discover our exclusive collection of elegant timepieces,
+                designed for those who appreciate timeless style.
+            </p>
+
+            <a href="#collection" class="btn">Explore Collection</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <div class="about-image">
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyAy2ExciWzGHx8U5mpIlVXN1q6qa1GsKEw3VlItKZrO5-QKNLRtHMBr_L&s=10"
+                alt="Elegant luxury wristwatch"
+                loading="lazy"
+            >
+
+        </div>
+
+        <div class="about-content">
+
+            <h2>⌚ About Our Watches</h2>
+
+            <h3>Timeless Style, Perfectly Crafted</h3>
+
+            <p>
+                Discover our collection of elegant watches, designed to
+                bring together modern style, premium quality, and timeless
+                elegance.
+            </p>
+
+            <p>
+                Whether you're dressing for a special occasion or adding
+                a touch of class to your everyday look, our watches help
+                make every moment count.
+            </p>
+
+            <a href="#collection" class="btn">Explore More</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- COLLECTION SECTION -->
+
+    <section class="collection" id="collection">
+
+        <div class="section-heading">
+
+            <h2>Our Collection ⌚</h2>
+
+            <p>
+                Explore our selection of timepieces for every style
+                and occasion.
+            </p>
+
+        </div>
+
+        <div class="collection-grid">
+
+            <article class="watch-card">
+
+                <img
+                    src="https://harshaystore.pk/cdn/shop/files/81_ROHG20uL._AC_SX679_900x.jpg?v=1754152069"
+                    alt="Classic wristwatch"
+                    loading="lazy"
+                >
+
+                <h3>Classic Watch</h3>
+
+                <p>
+                    Timeless designs that never go out of style.
+                </p>
+
+            </article>
+
+
+            <article class="watch-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8oaKLwgWf9yP3TqC5Y7sX7QpPktA-ukFtqDRlBo-qYYFtYgKeXEkZff-f&s=10"
+                    alt="Luxury wristwatch"
+                    loading="lazy"
+                >
+
+                <h3>Luxury Watch</h3>
+
+                <p>
+                    Elegant timepieces crafted for sophistication.
+                </p>
+
+            </article>
+
+
+            <article class="watch-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFTozcQPQozt6fOT2NpIkjCDn1XCLuKxCnn0tDTJKT_OXsOtvDmVHNoVY&s=10"
+                    alt="Sport wristwatch"
+                    loading="lazy"
+                >
+
+                <h3>Sport Watch</h3>
+
+                <p>
+                    Bold, durable watches for an active lifestyle.
+                </p>
+
+            </article>
+
+
+            <article class="watch-card">
+
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGyWbYizmyrxY5-UXFS5YRyHgCtYIu8ZLP6zkDcDP_2OZhpJSHPPdz0PU&s=10"
+                    alt="Minimal wristwatch"
+                    loading="lazy"
+                >
+
+                <h3>Minimal Watch</h3>
+
+                <p>
+                    Simple and modern designs for everyday elegance.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have a question? We're here to help.
+                Get in touch with us today.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-box contact-info">
+
+                <h3>Contact Information 📞</h3>
+
+                <p>
+                    <strong>📍 Address</strong><br>
+                    Karachi
+                </p>
+
+                <p>
+                    <strong>📱 Phone</strong><br>
+                    +92 3155983151
+                </p>
+
+                <p>
+                    <strong>✉ Email</strong><br>
+                    tahamideveloper@example.com
+                </p>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-box">
+
+                <h3>Send Us a Message</h3>
+
+                <form class="contact-form" action="#" method="post">
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Enter Your Name"
+                        aria-label="Your name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter Your Email"
+                        aria-label="Your email"
+                        required
+                    >
+
+                    <textarea
+                        name="message"
+                        placeholder="Write Your Message"
+                        aria-label="Your message"
+                        required
+                    ></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+
+            <h2>TIMELESS</h2>
+
+            <p>Elegance that lasts beyond time.</p>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Timeless. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

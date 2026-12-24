@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>card</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <div class="card">
+    <div class="row">
+        <div class="col">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEM6rY2WqLnHAl_fBP8-2KtvqCzFB9vkA_5MAziIaJ6Kaa9qiWZQ1B7RdU&s=10" alt="">
+        </div>
+
+        <div class="col">
+            <h1 class="m-3 text-center card-tittle">Student Registration Form</h1>
+            <div class="card-body">
+                <div class="d-flex gap-5">
+            <input class="form-control" type="text" placeholder="Fisrt Name">
+            <input class="form-control" type="text" placeholder="Last Name">
+            </div>
+            <input class="form-control mt-3" type="text" placeholder="Address">
+
+            <div class="my-3">
+            <label><strong>Gender:</strong></label>
+            
+            <input type="radio" name="gender">
+            <label for="">Male</label>
+
+            <input  type="radio" name="gender">
+            <label for="">Female</label>
+
+            <input  type="radio" name="gender">
+            <label for="">Other</label>
+            </div>
+             
+            <div class="d-flex gap-5">
+            <select class="form-select ">
+                <option selected disabled>State</option>
+                <option value="">1</option>
+                <option value="">2</option>
+                <option value="">3</option>
+            </select>
+
+            <select class="form-select ">
+                <option selected disabled>City</option>
+                <option value="">Karachi</option>
+                <option value="">Hyderabad</option>
+                <option value="">Islamabad</option>
+            </select>
+            </div>
+            
+            <input class="form-control mt-3" type="password" placeholder="Password"> 
+            <input class="form-control mt-3" type="text" placeholder="Course"> 
+            <input class="form-control mt-3" type="email" placeholder="Email"> 
+             
+            <div class="float-end mt-3 btn-lg">
+            <button class="btn btn-outline-secondary">Reset All</button>
+            <button class="btn btn-warning">Submit</button>
+            </div>
+        </div>
+        </div>
+    </div>
+    </div>
+    
+</body>
+</html>

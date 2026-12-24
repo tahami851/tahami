@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.js" integrity="sha512-jx7pKV1OCCwD8nJVKETycdimr+xPg3VCP0Wc5tX0RdpusPKEC72eB5cyqgT48K5HxbXvbxIc/oDVb70QMhSeLw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    
+</head>
+<body>
+    <button id="btn1">FadeOut Image</button><br><br>
+    <button id="btn2">FadeIn Image</button><br><br>
+    <button id="btn3">Fade Toogle Image</button><br><br>
+
+    <img  src="https://static.vecteezy.com/system/resources/thumbnails/083/933/835/small/beautiful-and-inspiring-picture-detailing-a-bright-hot-air-balloon-over-river-pure-cozy-perfect-for-creatives-moods-stock-image-free-photo.jpeg" alt="" id="img1">
+
+    <script>
+        $(document).ready(function(){
+            // FadeOut
+            $('#btn1').click(function () {
+                $('#img1').fadeOut(2000);
+            });
+
+            // FadeIn
+            $('#btn2').click(function () {
+                $('#img1').fadeIn(2000);
+            });
+
+            // Fade Toogle
+            $('#btn3').click(function () {
+                $('#img1').fadeToggle(2000);
+            });
+        });
+    </script>
+</body>
+</html>

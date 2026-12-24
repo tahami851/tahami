@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Form Validation</h1>
+    <form onsubmit="return form_Validation()" style="text-align: center;">
+        <label>Gr</label>
+        <input type="Gr" id="gr"><br><br>
+
+        <label>Name</label>
+        <input type="text" id="name"><br><br>
+
+        <label>Password</label>
+        <input type="password" id="pass"><br><br>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmp"><br><br>
+
+        <label>Email</label>
+        <input type="email" id="email"><br><br>
+
+        <input type="submit"><br><br>
+    </form>
+
+    <script>
+        function form_Validation() {
+           let a =  document.getElementById('gr').value;
+           let b =  document.getElementById('name').value;
+           let c =  document.getElementById('pass').value;
+           let d =  document.getElementById('confirmp').value;
+           let e =  document.getElementById('email').value;
+        if (a == "") {
+           alert("Gr is required");
+           return false;
+        }
+        if (b == "") {
+           alert("Name is required");
+           return false;
+        }
+        if (c == "") {
+           alert("Password is required");
+           return false;
+        }
+        if (d == "") {
+           alert("Confirm PAssword is required");
+           return false;
+        }
+        if (e == "") {
+           alert("Eamil is required");
+           return false;
+        }
+
+        }
+    </script>
+</body>
+</html>

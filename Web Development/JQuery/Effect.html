@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.js" integrity="sha512-jx7pKV1OCCwD8nJVKETycdimr+xPg3VCP0Wc5tX0RdpusPKEC72eB5cyqgT48K5HxbXvbxIc/oDVb70QMhSeLw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <style>
+        
+    </style>
+</head>
+<body>
+    <button id="btn1">Hide Content</button>
+    <button id="btn2">Show Content</button>
+    <button id="btn3">Toggle Content</button>
+
+    <p id="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, perspiciatis facere at necessitatibus minus accusantium quas. Architecto saepe cum molestias similique repellendus hic, ducimus unde veniam nulla sunt fugiat distinctio adipisci delectus perspiciatis! Quis quo, eligendi odit mollitia nihil repellendus sunt maiores quia id aspernatur quaerat temporibus, iste suscipit vitae.</p>
+
+    <script>
+        $(document).ready(function(){
+            // Hide Content
+            $('#btn1').click(function(){
+                $('#p1').hide(3000);
+            });
+
+            // Show Content
+            $('#btn2').click(function(){
+                $('#p1').show(3000);
+            });
+
+            // Toggle Content
+            $('#btn3').click(function(){
+                $('#p1').toggle(3000);
+            });
+        });
+    </script>
+</body>
+</html>

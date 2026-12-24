@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <span id="min">00</span> : <span id="sec">00</span><br><br>
+    <button id="st">Start</button>
+    <button id="stp">Stop</button>
+    <button id="res">Reset</button>
+
+    <script>
+        let minute = 0,second = 0,x;
+        document.getElementById('st').onclick = ()=>{
+            x = setInterval(()=>{
+            second++;
+            if (second === 60) {
+                second = 0;
+                minute++;
+                document.getElementById('min').textContent = minute <10 ? '0'+ minute : minute;               
+            }
+        document.getElementById('sec').textContent = second< 10 ? '0' + second : second;  
+      },10);
+    }
+    
+        document.getElementById('stp').onclick = ()=>{
+            clearInterval(x);
+        }
+        document.getElementById('res').onclick = () => {
+    clearInterval(x);
+    minute = 0;
+    second = 0;
+
+    document.getElementById('min').textContent = '00';
+    document.getElementById('sec').textContent = '00';
+}
+        
+    
+
+    </script>
+</body>
+</html>

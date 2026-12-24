@@ -1,0 +1,803 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tahami | Web Developer</title>
+
+    <link href="Luxury Gold Developer Monogram Logo.png" rel="icon">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #090a0c;
+  --card: #121419;
+  --gold: #d4af37;
+  --white: #f5f5f5;
+  --muted: #a1a4ad;
+  --border: rgba(255,255,255,.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.gold,
+h2 span {
+  color: var(--gold);
+}
+
+/* NAVBAR */
+.navbar {
+  padding: 14px 0;
+  background: rgba(9,10,12,.95);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+  color: white;
+  font-size: 2.2rem;
+  font-weight: 700;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.navbar-brand span {
+  color: var(--gold);
+}
+
+.nav-link {
+  color: #ddd;
+  margin-left: 8px;
+  transition: .3s;
+}
+
+.nav-link:hover {
+  color: var(--gold);
+}
+
+.navbar-toggler {
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+/* HOME */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 130px 0 80px;
+  background: radial-gradient(
+    circle at 80% 40%,
+    rgba(212,175,55,.09),
+    transparent 40%
+  );
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.7rem, 5vw, 4.7rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.description {
+  max-width: 600px;
+  margin-bottom: 25px;
+}
+
+.hero p a {
+  color: var(--white);
+}
+
+.hero p a:hover {
+  color: var(--gold);
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+  width: 310px;
+  height: 310px;
+  max-width: 85%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  padding: 8px;
+  border: 2px solid var(--gold);
+  background: #151515;
+  box-shadow: 0 0 40px rgba(212,175,55,.15);
+  transition: .4s;
+}
+
+.profile-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 55px rgba(212,175,55,.3);
+}
+
+/* BUTTONS */
+.btn {
+  padding: 12px 22px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.gold-btn {
+  color: #090909;
+  background: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.gold-btn:hover {
+  color: #000;
+  background: #f0d779;
+  border-color: #f0d779;
+  transform: translateY(-3px);
+}
+
+.outline-btn {
+  color: white;
+  border: 1px solid #555;
+  margin-left: 8px;
+}
+
+.outline-btn:hover {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+/* ALL SECTIONS */
+.section {
+  padding: 100px 0;
+  border-top: 1px solid var(--border);
+}
+
+.section .gold {
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 15px 0 25px;
+}
+
+.section-text {
+  max-width: 700px;
+}
+
+/* EXPERIENCE AND SERVICES */
+.content-card,
+.skill-card,
+.project-card {
+  height: 100%;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: .3s;
+}
+
+.content-card {
+  padding: 28px;
+}
+
+.content-card:hover,
+.skill-card:hover,
+.project-card:hover {
+  border-color: rgba(212,175,55,.6);
+  transform: translateY(-5px);
+}
+
+.content-card h3,
+.skill-card h3,
+.project-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.service-icon {
+  color: var(--gold);
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skill-card {
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.skill-card i {
+  color: var(--gold);
+  font-size: 2.5rem;
+  margin-bottom: 18px;
+}
+
+.skill-card p {
+  margin-bottom: 0;
+}
+
+/* PROJECTS */
+.project-card {
+  overflow: hidden;
+}
+
+.project-card a {
+  display: block;
+}
+
+.project-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: top;
+  background: #202126;
+  transition: .4s;
+}
+
+.project-card a:hover .project-img {
+  transform: scale(1.04);
+}
+
+.project-card .p-3 a {
+  display: inline-block;
+}
+
+.project-card p {
+  font-size: .9rem;
+}
+
+/* CONTACT FORM */
+.form-label {
+  color: #ddd;
+}
+
+.form-control {
+  color: white;
+  background: #0b0c0f;
+  border: 1px solid #33353c;
+  padding: 13px;
+  border-radius: 5px;
+}
+
+.form-control::placeholder {
+  color: #777;
+}
+
+.form-control:focus {
+  color: white;
+  background: #0b0c0f;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(212,175,55,.12);
+}
+
+.form-status {
+  font-size: .9rem;
+}
+
+.form-status.success {
+  color: #7cdb9c;
+}
+
+.form-status.error {
+  color: #ff8d8d;
+}
+
+/* PREMIUM FOOTER */
+.premium-footer {
+  padding: 70px 0 20px;
+  background: #07080a;
+  border-top: 1px solid rgba(212,175,55,.3);
+}
+
+.footer-main {
+  padding-bottom: 45px;
+}
+
+.footer-brand {
+  color: white;
+  font-size: 3rem;
+  font-weight: 700;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.footer-brand span {
+  color: var(--gold);
+}
+
+.footer-tagline {
+  margin: 20px 0;
+  font-size: 1.8rem;
+  line-height: 1.4;
+}
+
+.footer-tagline span {
+  color: var(--gold);
+}
+
+.footer-description {
+  max-width: 380px;
+}
+
+.footer-heading {
+  font-size: 1.1rem;
+  margin-bottom: 22px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: var(--muted);
+  transition: .3s;
+}
+
+.footer-links a:hover {
+  color: var(--gold);
+  padding-left: 4px;
+}
+
+.footer-contact {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: #ccc;
+  overflow-wrap: anywhere;
+}
+
+.footer-contact i {
+  color: var(--gold);
+}
+
+.footer-contact:hover {
+  color: var(--gold);
+}
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.footer-socials a {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  color: var(--gold);
+  background: #151515;
+  border: 1px solid #333;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.footer-socials a:hover {
+  color: black;
+  background: var(--gold);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: .85rem;
+}
+
+.footer-bottom a {
+  color: var(--gold);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 991px) {
+  .section {
+    padding: 75px 0;
+  }
+
+  .navbar-collapse {
+    padding: 15px 0;
+  }
+
+  .nav-link {
+    margin-left: 0;
+    padding: 10px 0;
+  }
+
+  .hero {
+    padding-top: 130px;
+  }
+
+  .profile-img {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    text-align: center;
+    padding-top: 115px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .description {
+    font-size: .95rem;
+  }
+
+  .profile-img {
+    width: 230px;
+    height: 230px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .content-card {
+    padding: 22px;
+  }
+
+  .project-img {
+    height: 200px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><span>Tahami.</span></a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <i class="bi bi-list"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <p class="gold">FRONT-END WEB DEVELOPER</p>
+
+        <h1>Hi, I'm Tahami.<br>
+          <span>Building Modern Websites.</span>
+        </h1>
+
+        <p class="description">
+          I create modern, responsive and attractive websites
+          using HTML, CSS, Bootstrap, Tailwind CSS and JavaScript.
+          I am improving my skills through personal projects.
+        </p>
+
+        <p><i class="bi bi-telephone gold"></i>
+          <a href="tel:+923155983151">+92 315 5983151</a>
+        </p>
+
+        <p><i class="bi bi-envelope gold"></i>
+          <a href="mailto:tahamideveloper@gmail.com">tahamideveloper@gmail.com</a>
+        </p>
+
+        <a href="#projects" class="btn gold-btn">View My Work</a>
+        <a href="#contact" class="btn outline-btn">Contact Me</a>
+      </div>
+
+      <div class="col-lg-5 text-center">
+        <!-- Put your own photo at images/tahami.jpg -->
+        <img src="image/Canva AI Image Oct 16, 2026, 11_23_32 AM.jpg" alt="Tahami" class="profile-img">
+        <p class="gold mt-3">Web Developer | Personal Projects</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="gold">01 / ABOUT ME</p>
+    <h2>About <span>Me</span></h2>
+
+    <p class="section-text">
+      I'm Tahami, an aspiring front-end web developer who enjoys
+      creating responsive websites and modern user interfaces.
+      I learn by building projects and practising web development.
+    </p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="container">
+    <p class="gold">02 / EXPERIENCE</p>
+    <h2>My <span>Experience</span></h2>
+
+    <div class="content-card">
+      <h3>Independent Front-End Developer</h3>
+      <p class="gold">Personal Projects | Ongoing</p>
+      <p>
+        Practising HTML, CSS, Bootstrap, Tailwind CSS and JavaScript
+        by creating personal websites and interactive interfaces.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container">
+    <p class="gold">03 / MY SKILLS</p>
+    <h2>Technologies I <span>Use</span></h2>
+
+    <div class="row g-4 mt-3">
+      <div class="col-md-4 col-sm-6">
+        <div class="skill-card"><i class="bi bi-filetype-html"></i><h3>HTML5</h3><p>Page structure</p></div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="skill-card"><i class="bi bi-filetype-css"></i><h3>CSS3</h3><p>Styling and layouts</p></div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="skill-card"><i class="bi bi-bootstrap"></i><h3>Bootstrap</h3><p>Responsive components</p></div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="skill-card"><i class="bi bi-wind"></i><h3>Tailwind CSS</h3><p>Utility-based styling</p></div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="skill-card"><i class="bi bi-filetype-js"></i><h3>JavaScript</h3><p>Interactive features</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <p class="gold">04 / SERVICES</p>
+    <h2>What I Can <span>Build</span></h2>
+
+    <div class="row g-4 mt-3">
+      <div class="col-md-4">
+        <div class="content-card">
+          <i class="bi bi-code-slash service-icon"></i>
+          <h3>Website Development</h3>
+          <p>Clean websites built with HTML, CSS and Bootstrap.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="content-card">
+          <i class="bi bi-phone service-icon"></i>
+          <h3>Responsive Design</h3>
+          <p>Layouts designed for mobile, tablet and desktop.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="content-card">
+          <i class="bi bi-lightning-charge service-icon"></i>
+          <h3>Interactive Websites</h3>
+          <p>JavaScript features and interactive user interfaces.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <p class="gold">05 / MY WORK</p>
+    <h2>Selected <span>Projects</span></h2>
+
+    <div class="row g-4 mt-3">
+
+      <div class="col-md-4">
+        <div class="project-card">
+          <a href="file:///I:/WEB%20DEVELOPMENT/CSS/Last%20Task.html" target="_blank" rel="noopener noreferrer">
+            <img src="image/watch.png.png"
+              alt="Watch Website"
+              class="project-img">
+          </a>
+          <div class="p-3">
+            <h3>Luxury Watch Website</h3>
+            <p>Elegant product website with responsive design.</p>
+            <p class="gold">HTML · CSS ·</p>
+            <a href="file:///I:/WEB%20DEVELOPMENT/CSS/Last%20Task.html" target="_blank" rel="noopener noreferrer" class="btn gold-btn">Live Preview ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="project-card">
+          <a href="YOUR_PROJECT_URL_2" target="_blank" rel="noopener noreferrer">
+            <img src="images/project-2.jpg" alt="To-do list project" class="project-img">
+          </a>
+          <div class="p-3">
+            <h3>To-Do List</h3>
+            <p>A simple interactive task management website.</p>
+            <p class="gold">HTML · CSS · JavaScript</p>
+            <a href="YOUR_PROJECT_URL_2" target="_blank" rel="noopener noreferrer" class="btn gold-btn">Live Preview ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="project-card">
+          <a href="YOUR_PROJECT_URL_3" target="_blank" rel="noopener noreferrer">
+            <img src="images/project-3.jpg" alt="Web development project" class="project-img">
+          </a>
+          <div class="p-3">
+            <h3>My Next Project</h3>
+            <p>Add your own project description here.</p>
+            <p class="gold">HTML · CSS · Bootstrap</p>
+            <a href="YOUR_PROJECT_URL_3" target="_blank" rel="noopener noreferrer" class="btn gold-btn">Live Preview ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <p class="gold">06 / CONTACT</p>
+    <h2>Let's Work <span>Together</span></h2>
+    <p class="section-text">Have a project idea? Send me a message.</p>
+
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="content-card">
+          <h3>Contact Details</h3>
+          <p><i class="bi bi-envelope gold"></i>
+            <a href="mailto:tahamideveloper@gmail.com">tahamideveloper@gmail.com</a>
+          </p>
+          <p><i class="bi bi-telephone gold"></i>
+            <a href="tel:+923155983151">+92 315 5983151</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <!-- Replace YOUR_FORM_ID with your real Formspree ID -->
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="content-card">
+          <label for="name" class="form-label">Your Name</label>
+          <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+
+          <label for="email" class="form-label mt-3">Your Email</label>
+          <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+
+          <label for="subject" class="form-label mt-3">Subject</label>
+          <input type="text" class="form-control" id="subject" name="subject" placeholder="Message subject" required>
+
+          <label for="message" class="form-label mt-3">Message</label>
+          <textarea class="form-control" id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+          <button type="submit" id="submitButton" class="btn gold-btn w-100 mt-4">Send Message <i class="bi bi-send"></i></button>
+          <p id="formStatus" class="form-status mt-3" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="premium-footer">
+  <div class="container">
+    <div class="row g-5 footer-main">
+      <div class="col-lg-5">
+        <a class="footer-brand" href="#home">T<span>ahami.</span></a>
+        <h3 class="footer-tagline">Building digital experiences<br><span>with purpose.</span></h3>
+        <p class="footer-description">I'm Tahami, an aspiring front-end developer creating modern websites through design and code.</p>
+        <div class="footer-socials">
+          <!-- Replace # with your real social profile URLs -->
+          <a href="#" aria-label="tiktok profile"><i class="bi bi-tiktok"></i></a>
+          <a href="#" aria-label="instagram profile"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="facebook profile"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="LinkedIn profile"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <h4 class="footer-heading">Get In Touch</h4>
+        <a class="footer-contact" href="mailto:tahamideveloper@gmail.com"><i class="bi bi-envelope"></i> tahamideveloper@gmail.com</a>
+        <a class="footer-contact" href="tel:+923155983151"><i class="bi bi-telephone"></i> +92 315 5983151</a>
+        <a href="#contact" class="btn gold-btn mt-3">Let's Work Together ↗</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Tahami. Made with <i class="bi bi-heart-fill gold"></i></p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+

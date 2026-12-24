@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.js" integrity="sha512-jx7pKV1OCCwD8nJVKETycdimr+xPg3VCP0Wc5tX0RdpusPKEC72eB5cyqgT48K5HxbXvbxIc/oDVb70QMhSeLw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        
+<style>
+    #p1{
+        display:none;
+    }
+</style>
+</head>
+<body>
+
+
+
+    <button id="btn1">Read More....</button>
+    <button id="stop1">Stop</button>
+    
+    <p id="p1">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsa praesentium consequuntur dignissimos maxime in tenetur ratione eaque iusto modi magni temporibus enim, ipsum earum ullam, debitis architecto atque quae eos! Error numquam repellat, repudiandae enim dolor laudantium labore atque voluptate eaque minima officia nemo, soluta consectetur eos nisi molestias id doloremque totam officiis vel quisquam! Quibusdam, alias nulla cum tempore eius, odit enim, neque nostrum suscipit inventore iste necessitatibus! Beatae perferendis corrupti quas tenetur quidem ipsam? Numquam, in neque! Atque ducimus fugiat quod suscipit aliquam nihil aliquid. Eveniet omnis autem, dicta illo similique eius, eligendi tenetur pariatur, deserunt accusantium ad?</p><br><br>
+
+
+     <button id="btn2">Read More....</button>
+    
+    <p id="p2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt veniam perspiciatis nulla porro unde magnam quibusdam numquam. Non sit repudiandae, fugit voluptatem voluptatibus cum harum pariatur ipsam similique mollitia nobis debitis vero vel ad id provident, itaque numquam? Consequatur non quam officia voluptatem dicta eaque corrupti harum natus sit unde. In beatae eum repudiandae? Quod, necessitatibus cum veritatis illum inventore officiis est, obcaecati architecto quo quia tempore quasi molestias id. Doloribus itaque minus voluptates error laudantium nisi quidem deserunt illum id libero esse ipsa ducimus ad sint inventore omnis explicabo dolor, adipisci excepturi ullam nobis eos! Vero consectetur ad labore?.</p><br><br>
+
+
+     <button id="btn3">Read More....</button>
+      
+    
+    <p id="p3">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat nam nihil fugit, tenetur maxime illo distinctio dolore quae sit itaque recusandae voluptates qui at sunt natus impedit dolorem, cumque laboriosam officia ea repellendus inventore! Quae labore hic sunt non? Quaerat facere, ducimus voluptate tenetur temporibus a dignissimos asperiores quibusdam deserunt eligendi? Assumenda illum neque velit culpa quod perspiciatis, et ad sint voluptates sed? Accusantium quis eligendi enim veniam perferendis rerum, ratione molestias accusamus illo repudiandae aspernatur autem tenetur, blanditiis libero, assumenda doloremque nulla eos earum sunt tempora dicta quos hic repellendus. Explicabo, optio dicta dolorem quod pariatur a ipsam facere?gjdhfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfbr
+    <br>asfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfasfas.</p>
+    
+    
+    <script>
+        $(document).ready(function () {
+            
+            // Slide Down
+            $('#btn1').click(function () {
+                $('#p1').stop(true,false).slideDown(1000);
+            });
+
+            // Stop Animation
+            $('#stop1').click(function () {
+              $('#p1').stop(true , false);
+            });
+
+            // Slide Up
+           $('#btn2').click(function () {
+               $('#p2').slideUp(1000);
+           });
+
+
+
+            // Slide toggle
+            $('#btn3').click(function () {
+                $('#p3').slideToggle(5000);
+            });
+
+
+        });
+    </script>
+</body>
+</html>

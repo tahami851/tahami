@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <H1>Lucky Draw🎁</H1>
+    <button onclick="Game()" id="btn">🎲Try Your Luck</button>
+    <p id="a"></p>
+    <p id="n"></p>
+    <img src="https://media.tenor.com/l-dQhJdg1_sAAAAj/lets-play.gif" alt="" id="gif"><br>
+   
+    
+    <script>
+        function Game() {
+            let img2 = document.getElementById('gif')
+            let w = 6; 
+            let randomnum = Math.floor(Math.random()*10);
+            let c = document.getElementById('a').innerHTML = "Generated number:"+" "+ randomnum;
+            
+            if (w == randomnum) {
+                
+                img2.src = 'https://cdn.pixabay.com/animation/2024/12/15/18/36/18-36-43-625_512.gif';
+            }
+            else{
+             img2.src = 'https://i.pinimg.com/originals/83/f8/3f/83f83f789cf69d36db3032919c277d6c.gif';
+
+            }
+
+
+            
+            
+        
+        
+        
+        
+        
+        
+        
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        
+
+        function season(month) {
+            
+            month = month.toLowerCase();
+
+
+            if (month == "december" || month == "january" || month == "febrary" )
+             {
+                document.write("<h2 style='color: aqua;'>This Season is Winter ❄</h2>")
+            }
+            else if ( month == "june" || month == "july" || month == "august" )
+             {
+                document.write("<h2 style='color:red'>This Season is Summer 🥵</h2>")
+            }
+            else if ( month == "september" || month == "octuber" || month == "november" ) 
+            {
+                document.write("<h2 style='color:antiquewhite;'>This Season is Autum  🍂</h2>")
+            }
+            else if ( month == "march" || month == "april" || month == "may" )
+             {
+                document.write("<h2 style='color:springgreen'>This Season is Spring ♨</h2>")
+            }
+            else {
+                document.write("Invalid Input Data")
+            }
+        }
+
+        
+            season(prompt("Enter Your Month"));
+    
+    </script>
+</body>
+</html>

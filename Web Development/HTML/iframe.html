@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iframe</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        h1{
+            text-align: center;
+        }
+        #map{
+            width: 70%;
+            height: 400px;
+            padding: 50px;
+            border-color: black;
+            background-color: bisque;
+            
+        }
+        #wikipedia{
+            width: 30%;
+            height: 400px;
+            padding: 20px;
+            border-color: rgb(24, 24, 24);
+            background-color: aliceblue;
+        }
+        iframe{
+            width: 30%;
+            height: 400px;
+            padding-left: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ifram (Inline Frame) Dashboard</h1>
+
+    <iframe width="873" height="491" src="https://www.youtube.com/embed/6cDqJlYQrzs" title="Motu को बेवकूफ बनाने में Sajjan Singh हुआ कामयाब | Motu Patlu | मोटू पतलू" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <iframe src="https://www.wikipedia.org/" frameborder="0" id="wikipedia"></iframe>
+
+    <iframe
+    src="https://www.google.com/maps?q=Hospital%20Chowrangi%20Karachi&output=embed"
+    width="50%"
+    height="400"
+    style="border:0;"
+    loading="lazy"
+    allowfullscreen id="map">
+   
+</iframe>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</head>
+<body>
+    <h1 class="text-primary text-center">Collapse Section</h1>
+
+    <div class="m-3">
+    <button class="btn btn-primary w-100" data-bs-toggle="collapse" data-bs-target="#hide1">What is HTML?</button>
+    <p class="collapse p-3" id="hide1">HTML stands for HyperText Markup Language. It is the standard markup language used to create and structure the skeletal framework of web pages</p>
+    </div>
+
+    <div class="m-3">
+    <button class="btn btn-success w-100" data-bs-toggle="collapse" data-bs-target="#hide2">What is CSS ?</button>
+    <p class="collapse p-3" id="hide2">CSS stands for Cascading Style Sheets, and it is the standard design language used to format, style, and layout web pages</p>
+    </div>
+
+    <div class="m-3">
+    <button class="btn btn-warning w-100" data-bs-toggle="collapse" data-bs-target="#hide3">What is Javascript ?</button>
+    <p class="collapse p-3" id="hide3">JavaScript is a versatile, high-level programming language that brings interactivity and dynamic features to websites.</p>
+    </div>
+
+    <div class="m-3">
+    <button class="btn btn-danger w-100" data-bs-toggle="collapse" data-bs-target="#hide4">What is Bootstrap ?</button>
+    <p class="collapse p-3" id="hide4">Bootstrap is a free, open-source front-end development framework used to build responsive, mobile-first websites and web applications</p>
+    </div>
+
+    <hr>
+
+    <h1 class="text-center text-warning">Dropdown Section</h1>
+
+    <div class="dropdown">
+  <button class="btn btn-secondary dropdown-toggle w-100" data-bs-toggle="dropdown" >
+    Dropdown button
+  </button>
+  <ul class="dropdown-menu ">
+    <li><a class="dropdown-item " href="#">HTML</a></li>
+    <li><a class="dropdown-item" href="#">CSS</a></li>
+    <li><a class="dropdown-item" href="#">Java Script</a></li>
+  </ul>
+</div>
+
+<div class="dropdown mt-5">
+     <button class="w-100 btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">        
+        Select Timing
+    </button>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">5 to 7</a></li>
+        <li><a class="dropdown-item" href="#">7 to 9</a></li>
+        <li><a class="dropdown-item" href="#">9 to 10</a></li>
+    </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fashion Store | Latest Collection</title>
+
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <style>
+
+/* GENERAL CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5f1;
+    color: #222;
+}
+
+/* HEADER */
+
+.header {
+    background: #222;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    color: #eab77f;
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header a:hover {
+    color: #eab77f;
+}
+
+/* NAVBAR */
+
+#nav1 {
+    background: #222;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 18px 20px;
+    border-bottom: 2px solid #eab77f;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+#nav1 a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    position: relative;
+    transition: 0.3s;
+    cursor: pointer;
+    margin-left: 100px;
+}
+
+#nav1 a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #eab77f;
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+#nav1 a:hover {
+    color: #eab77f;
+}
+
+#nav1 a:hover::after {
+    width: 100%;
+}
+
+/* MOBILE NAVBAR */
+
+@media (max-width: 600px) {
+    #nav1 {
+        gap: 20px;
+        padding: 18px 10px;
+        flex-wrap: wrap;
+    }
+
+    #nav1 a {
+        font-size: 13px;
+    }
+}
+
+/* SALE BANNER */
+
+.sale-banner {
+    background: #e9b77e;
+    padding: 13px;
+    text-align: center;
+    position: relative;
+}
+
+.sale-banner h4 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.sale-banner p {
+    font-size: 14px;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 8px;
+    font-size: 27px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close:hover {
+    color: white;
+    transform: rotate(90deg);
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(120deg, #e0d4c3, #f2e5d6);
+    text-align: center;
+    padding: 85px 15px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: #29221c;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #5b5148;
+    margin-bottom: 25px;
+}
+
+.hero a {
+    display: inline-block;
+    background: #222;
+    color: white;
+    padding: 12px 27px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    background: #c47b32;
+    transform: translateY(-3px);
+}
+
+/* PRODUCTS SECTION */
+
+.products {
+    padding: 55px 20px 65px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    font-size: 15px;
+    color: #777;
+}
+
+/* PRODUCT CONTAINER */
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* PRODUCT CARD */
+
+.product-card {
+    background: white;
+    width: 270px;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* PRODUCT IMAGE */
+
+.product-card img {
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* PRODUCT TEXT */
+
+.product-card h3 {
+    font-size: 19px;
+    margin: 16px 0 10px;
+}
+
+.product-card h4 {
+    color: #c47b32;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* READ MORE BUTTON */
+
+.read-more {
+    display: inline-block;
+    background: #222;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px !important;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.read-more:hover {
+    background: #c47b32;
+}
+
+/* PRODUCT DETAILS */
+
+.details {
+    display: none;
+    margin-top: 17px;
+    padding: 13px 8px;
+    background: #faf1e7;
+    border-radius: 7px;
+}
+
+.details h4 {
+    color: #a76525;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.details p {
+    font-size: 13px;
+    color: #555;
+    margin: 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #eab77f;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 10px 0;
+    color: #ccc;
+}
+
+footer a {
+    color: #eab77f;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 16px;
+    }
+
+    .header h2 {
+        font-size: 19px;
+    }
+
+    #nav1 {
+        gap: 15px;
+        padding: 15px 8px;
+        flex-wrap: wrap;
+    }
+
+    #nav1 a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .sale-banner h4 {
+        font-size: 14px;
+        padding: 0 20px;
+    }
+
+    .product-container {
+        gap: 22px;
+    }
+
+    .product-card {
+        width: min(100%, 320px);
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .close {
+        right: 10px;
+        font-size: 22px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <h2>FASHION STORE</h2>
+
+        <a id="menu">☰ Categories</a>
+
+    </header>
+
+
+    <!-- NAVBAR -->
+
+    <nav id="nav1">
+
+        <a>Home</a>
+        <a>Men</a>
+        <a>Women</a>
+        <a>Shoes</a>
+        <a>Contact</a>
+
+    </nav>
+
+
+    <!-- SALE BANNER -->
+
+    <div class="sale-banner" id="hide">
+
+        <h4>MEGA SALE! 50% OFF ON ALL PRODUCTS</h4>
+
+        <p>Limited Time Offer</p>
+
+        <span class="close" id="cut">&times;</span>
+
+    </div>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <h1>New Fashion Collection</h1>
+
+        <p>Discover Your Style With Our Latest Collection</p>
+
+        <a href="#products">Explore Collection</a>
+
+    </section>
+
+
+    <!-- PRODUCTS SECTION -->
+
+    <section class="products" id="products">
+
+        <div class="section-heading">
+
+            <h2>Our Products</h2>
+
+            <p>Explore Our Latest Fashion Collection</p>
+
+        </div>
+
+
+        <div class="product-container">
+
+
+            <!-- PRODUCT 1 -->
+
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+                    alt="Premium T-Shirt">
+
+                <h3>Premium T-Shirt</h3>
+
+                <h4>Rs. 1500</h4>
+
+                <p>Premium quality cotton T-shirt.</p>
+
+                <a class="read-more" id="btn1">Read More ↓</a>
+
+                <div class="details" id="detail1">
+
+                    <h4>Product Details</h4>
+
+                    <p>
+                        100% Premium Cotton.
+                        Soft fabric, comfortable fitting
+                        and perfect for everyday wear.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=500"
+                    alt="Denim Jeans">
+
+                <h3>Denim Jeans</h3>
+
+                <h4>Rs. 2500</h4>
+
+                <p>Stylish and comfortable denim jeans.</p>
+
+                <a class="read-more" id="btn2">Read More ↓</a>
+
+                <div class="details" id="detail2">
+
+                    <h4>Product Details</h4>
+
+                    <p>
+                        Latest Fashion Design.
+                        Premium denim fabric with a stylish
+                        look and comfortable fitting.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500"
+                    alt="Fashion Shoes">
+
+                <h3>Fashion Shoes</h3>
+
+                <h4>Rs. 3500</h4>
+
+                <p>Latest stylish fashion shoes.</p>
+
+                <a class="read-more" id="btn3">Read More ↓</a>
+
+                <div class="details" id="detail3">
+
+                    <h4>Product Details</h4>
+
+                    <p>
+                        Comfortable & Stylish.
+                        Modern design, quality material
+                        and suitable for everyday use.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer id="footer">
+
+        <h3>FASHION STORE</h3>
+
+        <p>Discover Your Style With Our Latest Collection.</p>
+
+        <p>Contact: <a href="mailto:tahamideveloper@gmail.com">fashionstore@gmail.com</a></p>
+
+        <p>© 2026 Fashion Store. All Rights Reserved.</p>
+
+    </footer>
+
+
+
+    <!-- JQUERY -->
+
+    <script>
+
+        $(document).ready(function() {
+
+
+            // NAVBAR SLIDE TOGGLE
+
+            $('#menu').click(function() {
+
+                $('#nav1').slideToggle(500);
+
+            });
+
+
+            // SALE BANNER HIDE
+
+            $('#cut').click(function() {
+
+                $('#hide').slideUp(500);
+
+            });
+
+
+            // IMAGE OPACITY ANIMATION
+
+            $('img').click(function() {
+
+                $(this).stop(true);
+
+                $(this).animate({
+
+                    opacity: 0.3
+
+                }, 400);
+
+                $(this).animate({
+
+                    opacity: 1
+
+                }, 400);
+
+            });
+
+
+            // PRODUCT 1 DETAILS
+
+            $('#btn1').click(function() {
+
+                $('#detail1').slideToggle(500);
+
+                if ($('#detail1').is(':visible')) {
+
+                    $(this).text('Read More ↓');
+
+                } else {
+
+                    $(this).text('Read More ↓');
+
+                }
+
+            });
+
+
+            // PRODUCT 2 DETAILS
+
+            $('#btn2').click(function() {
+
+                $('#detail2').slideToggle(500);
+
+            });
+
+
+            // PRODUCT 3 DETAILS
+
+            $('#btn3').click(function() {
+
+                $('#detail3').slideToggle(500);
+
+            });
+
+
+        });
+
+    </script>
+
+</body>
+</html>

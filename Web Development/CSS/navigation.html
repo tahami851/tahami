@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation</title>
+    <style>
+        body{
+            margin: 0%;
+            padding: 0%;
+            background-color: #F4F7FC;
+        }
+        /* navigation */
+        nav{
+            height: 45px;
+            background-color: #0F1F38;
+        }
+        li{
+            float: left;
+            width: 150px;
+            list-style: none;
+            line-height: 45px;
+            text-align: center;
+        }  
+        a{
+            color:white;
+            text-decoration: none;
+        }
+        li:hover{
+            background-color: #FFD700;
+            transition: 0.5s;
+            border-radius: 10px;
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+        .courses:hover a{
+            display: block;
+        }
+
+        /* dropdown */
+        .dropdown{
+           float:right;
+        }
+        .dropdown li:hover{
+            background-color: #112240;
+        }
+        .dropdown li a{
+            color:#FFFFFF;
+            display: none;
+        }
+
+
+        /* web-course */
+
+        .web-list li{
+            float: right;
+            background-color: #FFD700;
+           
+            
+        }
+        
+
+        .web-list li{
+            display: none;
+            
+            
+        }
+        .web-courses:hover li{
+            display: block;
+        }
+        .web-courses
+        {
+            position: relative;
+        }
+        .web-list{
+            position: absolute;
+            left: 72%;
+            top: 0px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">About us</a></li>
+            <li class="courses"><a href="#">Courses</a>
+
+            <ul class="dropdown">
+                <li><a href="#">CIT</a></li>
+                <li><a href="#">DIT</a></li>
+                <li class="web-courses"><a href="#">WEB</a>
+                    <ul class="web-list">
+                        <li><a href="#">HTML</a></li>
+                        <li><a href="#">CSS</a></li>
+                        <li><a href="#">JAVA</a></li>     
+                    </ul>
+                </li>
+            </ul>
+            </li>
+        </ul>
+    </nav>
+</body>
+</html>

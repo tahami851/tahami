@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let second = 0;
+
+        let x = setInterval(() => {
+            second++;
+            document.write(
+                'Chai Puk Rahi hai 😋 ---- second ' + second + '<br>'
+            );
+        }, 1000);
+
+        setTimeout(() => {
+            document.write("Chai Puk Gai Ye lo Miss☕");
+            clearInterval(x);
+        }, 6000);
+    </script>
+</body>
+</html>

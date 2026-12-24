@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       #red{
+         background-color: red;
+         border: none;
+         color: white;
+       }
+       #blue{
+         background-color: blue;
+         border: none;
+         color: white;
+       }
+       #green{
+         background-color: greenyellow;
+         border: none;
+       }
+       #yellow{
+         background-color: yellow;
+         border: none;
+       }
+    </style>
+</head>
+<body>
+    <h1 id="h1">Hello Script!</h1>
+    <button id="red" onclick="red()">Red</button>
+    <button id="blue" onclick="blue()">BLue</button>
+    <button id="green" onclick="green()">Green</button>
+    <button id="yellow" onclick="yellow()">Yellow</button>
+
+    <script>
+        let a = document.querySelector('body');
+       function red() {
+        let x = document.getElementById('h1').innerHTML = "Color changed";
+        if (a == a) {
+           a.style.background = "red" 
+        }
+       }
+       
+       function blue() {
+        
+        if (a == a) {
+           a.style.background = "blue" 
+        }
+       }
+       function green() {
+        if (a == a) {
+           a.style.background = "green" 
+        }
+       }
+       function yellow() {
+        if (a == a) {
+           a.style.background = "yellow" 
+        }
+       }
+    </script>
+</body>
+</html>

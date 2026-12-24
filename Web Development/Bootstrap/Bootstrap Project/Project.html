@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Luxury Vision</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+       <link rel="icon" href="pics/download-removebg-preview.png" >
+       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" >
+
+       <link rel="stylesheet" href="project.css">
+
+</head>
+<body>
+  
+ <input type="checkbox" id="close-popup">
+
+<div class="welcome-overlay">
+    <div class="welcome-box">
+
+        <label for="close-popup" class="close-btn">&times;</label>
+
+        <h2>✨ Welcome to Eyewear Website ✨</h2>
+
+        <p>Discover Premium Eyewear</p>
+
+        <button class="shop-btn" onclick="closeWelcome()">Explore Collection</button>
+
+    </div>
+</div>
+
+    <!-- navbar  -->
+    <nav class="navbar bg-dark navbar-dark navbar-expand-lg p-2 fixed-top" style="height: 80px;">
+        <a class="navbar-brand" href="../home.html">
+        <img src="pics/Luxury_eyewear_brand_logo_design_2K_20260919225559-removebg-preview.png" alt="" width="200px"></a>
+        <button class="navbar-toggler" data-bs-target="#nav" data-bs-toggle="collapse">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+            
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav mx-auto me-auto" style="gap: 50px;">
+                <li><a class="nav-link active"href="Project.html">Home</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link" href="collection.html">Collection</a></li>
+                <li><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            
+             <form class="d-flex">
+                <input type="search" class="form-control me-2" placeholder="Search">
+                 <button class="btn btn-outline-warning">Login</button>
+             </form>
+        </div>
+    </nav>
+
+    <!-- carosel/ Hero section  -->
+    <div class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="8000" id="move" style="margin-top: 80px;">
+        <!-- inner -->
+        <div class="carousel-inner">
+            <!-- item 1 -->
+            <div class="carousel-item active">
+                <video class="d-block w-100"autoplay muted loop playsinline style="height: 400px; object-fit: cover;">
+                <source src="pics/Luxury_eyeglasses_rotating_above…_20260916235143.mp4" class="w-100" type="video/mp4">
+                </video>  
+            </div>
+
+            <div class="carousel-item">
+                <video class="d-block w-100"autoplay muted loop playsinline style="height: 400px; object-fit: cover;">
+                 <source src="pics/Eyewear_promotional_video_rotati…_20260916234517.mp4" class="w-100" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="carousel-item">
+                <video class="d-block w-100"autoplay muted loop playsinline style="height: 400px; object-fit: cover;">
+                <source src="pics/TAHAMI_luxury_eyewear_campaign_r…_20260915231900.mp4" class="w-100" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="carousel-item">
+                <video class="d-block w-100"autoplay muted loop playsinline style="height: 400px; object-fit: cover;">
+                <source src="pics/TAHAMI_eyewear_commercial_animation_20260915232128.mp4" class="w-100" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="carousel-item">
+                <video class="d-block w-100"autoplay muted loop playsinline style="height: 400px; object-fit: cover;">
+                <source src="pics/Eyeglasses_rotating_on_black_sur…_20260916235828.mp4" class="w-100" type="video/mp4">
+                </video>
+            </div>
+
+
+            
+    </div>
+            <!-- <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#move">
+              <span class="carousel-control-prev-icon"></span>
+            </button>  
+              
+            <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#move">
+                <span class="carousel-control-next-icon"></span>
+            </button>  -->
+
+        <div class="carousel-indicators">
+            <button data-bs-slide-to="0" data-bs-target="#move" class="active"></button>
+            <button data-bs-slide-to="1" data-bs-target="#move"></button>
+            <button data-bs-slide-to="2" data-bs-target="#move"></button>
+            <button data-bs-slide-to="3" data-bs-target="#move"></button>
+            <button data-bs-slide-to="4" data-bs-target="#move"></button>
+        </div>
+    </div>
+     
+     <!-- marquee  -->
+    <div class="marquee mt-3">
+        <div class="marquee-content">
+                ✨ NEW COLLECTION - PREMIUM EYEWEAR - FREE SHIPPING - SHOP NOW ✨
+        </div>
+    </div>
+
+
+    <!-- Navtabs  -->
+    <div class="tabs mt-3">
+
+    <button class="tab-btn active" data-tab="new">
+      New Arrival
+    </button>
+
+    <button class="tab-btn" data-tab="men">
+      Men
+    </button>
+
+    <button class="tab-btn" data-tab="women">
+      Women
+    </button>
+
+    <button class="tab-btn" data-tab="sunglasses">
+      Sunglasses
+    </button>
+
+    <button class="tab-btn" data-tab="offer">
+      Offer
+    </button>
+
+  </div>
+  
+  <!-- New Arrival  -->
+  <div class="products tab-content active m-5" id="new">
+
+    <div class="card">
+      <div class="media">
+        <img src="https://dubuypk.com/cdn/shop/files/3-transparent-purple-feet-purple-yellow-pieces-verywork-womens-retro-square-frame-fashion-glasses-1_480x480.webp?v=1749725893">
+        <video muted loop playsinline>
+          <source src="pics/tiksss-madina_optics-50644485-hd.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$9.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjFhhquNTMhxJaN0QHG2J1PJ6pyB18m2uHdut-ugaKJhTsF2IGzbmW5NEY&s=10">
+        <video muted loop playsinline>
+          <source src="pics/Delivery Across Pakistan   COD Available   For Order! Whatsapp- 0318-2942654.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$12.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnx3NX5Ci-0_avS5ZQ-M84hco_cjx2DIzd_90PL8rskxik819q4cTVE9A&s=10">
+        <video muted loop playsinline>
+          <source src="pics/Order now  Whatsapp- 0318-2942654.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$14.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://image.made-in-china.com/202f0j00SncoaeLKlPpO/Wholesale-High-Quality-1-1-Classic-Style-Sunglasses-Fashion-Glasses.webp">
+        <video muted loop playsinline>
+          <source src="pics/Retro Oval Sunglasses Available 🩷 Back In Stock  Order Now !!! Free Cash On Delivery All Over Pakistan.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$19.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI7w8bJxHqUkfPRbQCcY7VBAOhahfp0CFCRIHkOtC9btMD0fqvKitbVzHb&s=10">
+        <video muted loop playsinline>
+          <source src="pics/Stunning Girls Glasses are now live...... Visit our website and order now . . . ..mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$24.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://i.pinimg.com/736x/29/cf/61/29cf612c59b8fa8e4c32982a5888a70e.jpg">
+        <video muted loop playsinline>
+          <source src="pics/Available. All type female or ladies glasses . Available in your eyesight. Place your glasses  order now.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$29.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1oNbxq9h3yH04dDaA4F4X6pMKTNimMhmelKmudH6SKzCavQG2sF-Dlh7g&s=10">
+        <video muted loop playsinline>
+          <source src="pics/Rimless Glasses For Men  Delivery Across Pakistan  Whatsapp- 0318-2942654.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$34.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5P6xKpAHc95F7CW0ytdnPw7Jt3JQFt1KMUHxTacKRig&s">
+        <video muted loop playsinline>
+          <source src="pics/ALL COLORS AVAILABLE.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$39.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://img.lazcdn.com/g/p/ee9698e46975f5d3c76deb5d8843d834.jpg_720x720q80.jpg">
+        <video muted loop playsinline>
+          <source src="pics/4464848-uhd_3840_2160_25fps.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$44.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgci7PpT3zCX7HXvT3sAHpjH1UqIlou3QYjf608x_zFw&s=10">
+        <video muted loop playsinline>
+          <source src="pics/Creating_sunglasses_product_video_20260917232616.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="price">$49.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+  </div>
+
+  <!-- Men  -->
+  <div class="products tab-content m-5" id="men">
+
+    <!-- 10 cards -->
+    <div class="card">
+      <div class="media">
+        <img src="https://img.ltwebstatic.com/v4/j/spmp/2026/03/30/7b/17748396764971d6e8e9f3017de019ded35ababf10_thumbnail_405x552.jpg">
+      </div>
+      <div class="price">$19.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaFPgow9I_ibgrRD-lskwUpAbvUbAkdTcRePMkoSMS9HLybC5XHPyxq8o&s=10">
+        
+      </div>
+      <div class="price">$24.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://img.kwcdn.com/product/fancy/fe485380-14ff-4ca0-bff3-c937f261921b.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp">
+        
+      </div>
+      <div class="price">$29.99</div>
+     <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://img.kwcdn.com/product/fancy/086e45c1-e9bb-4617-a584-c0e218bc7df4.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp">
+        
+      </div>
+      <div class="price">$34.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGUaND-oqnv0o6l3UwmnlviAflgpy4ahnGOQ6gqS1uWN70fuKLl1Fvxsdk&s=10">
+        
+      </div>
+      <div class="price">$39.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjpqHpIkwQyRzVhj_mEEHeS003CObFrefkiP8mJdluxCt7KeQXhJ8lID0&s=10">
+        
+      </div>
+      <div class="price">$44.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://img.kwcdn.com/product/fancy/fd4ff255-4197-4892-b5c7-d03a4bbd1228.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp">
+       
+      </div>
+      <div class="price">$49.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQveGEYxMe4_ZtrjOyyj6qg1hURDt4vTC4BM1LbRqNWyqUqpX_YzMBIa0c3&s=10">
+        
+      </div>
+      <div class="price">$54.99</div>
+     <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWfakNZWuV_m2BlhXrmQB_w13g-hm3lRbMpoLgAk2WQux2dPqXweEZdJE&s=10">
+        
+      </div>
+      <div class="price">$59.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjpb80In1DkH2ilARtSPefCT1K0DOdM_zrxTRx0MtOUfq0MnrSqv118ZoW&s=10">
+        
+      </div>
+      <div class="price">$64.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+  </div>
+
+
+  <!-- Women  -->
+  <div class="products tab-content m-5" id="women">
+
+    <!-- Same structure: women1 - women10 -->
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt2wiY2F76NE8K9e2-GyPld3rUuIM-5IAvSuWAyDVgIg&s=10">
+        
+      </div>
+      <div class="price">$15.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4vJXYJSZSnQa4T6odNKzGiimN1Ex_T88Z0PYLWIsgMQ&s=10">
+        
+      </div>
+      <div class="price">$19.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD2czrCQDvkBIoMguAVve-0iG4MHKzwiDH62H0B29iyX52JV_Dl3t43Raf&s=10">
+        
+      </div>
+      <div class="price">$24.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://sc01.alicdn.com/kf/H538dc18900ca4a3babc12d5badb0cc1au.jpg">
+        
+      </div>
+      <div class="price">$29.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOk2jJLvdD1UGHVeK3P4013TFMXW5k0lNMxSHO6-W5h1J5ikDt-BtmnB99&s=10">
+        
+      </div>
+      <div class="price">$34.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrCwwfO60pS3XMAuhhm3klameiOtAi1oDe3srpQtAhac8hyFCSJ_3PpTo&s=10">
+        
+      </div>
+      <div class="price">$39.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwD3kzb6Oq577G0uGJrH36ggEDRULGYQ7HKUWGKOrvBhHigigsIM4iFBgo&s=10">
+        
+      </div>
+      <div class="price">$44.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPTiC3e1k3N1RWy1iwGY-i0UvxK-jzJ18nQZkCw9CwoQxnh-xx3IofIKwj&s=10">
+        
+      </div>
+      <div class="price">$49.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcWdWV4Xvluu9RaQuG0BqkvizprMnD3ldso0IpVxF7NhwOsrSx-RUqF7U&s=10">
+        
+      </div>
+      <div class="price">$54.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPhSyXHHZvC8D_f0YHiQc4Q7_8okSABhq7hCYaR85I4_Ki3U0s7bdOWvg&s=10">
+        
+      </div>
+      <div class="price">$59.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+  </div>
+
+   <!-- Sunglasess  -->
+  <div class="products tab-content m-5" id="sunglasses">
+
+    <div class="card">
+      <div class="media">
+        <img src="https://img.kwcdn.com/product/fancy/fe1bc688-b102-4451-a40d-de57bb373e72.jpg?imageView2/2/w/500/q/60/format/webp">
+        
+      </div>
+      <div class="price">$9.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://www.ansargallery.com/_next/image?url=https%3A%2F%2Fmedia.ansargallery.com%2Fmedia%2Fcatalog%2Fproduct%2F3%2F1%2F3100000070168_1.jpg&w=828&q=75">
+        
+      </div>
+      <div class="price">$14.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://img.kwcdn.com/product/fancy/27d0c583-6ece-4abd-ad44-ad6f90b4234d.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp">
+       
+      </div>
+      <div class="price">$19.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnw6Qixd587gF7sn31tofSF2fqdcNjzI0UrNsK4Jr6JNHFqjcdoDtBGdk&s=10">
+        
+      </div>
+      <div class="price">$24.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2YGtW8UZN8wMNbOJBdRcbeE4pTXGF6ywEpnHgZ0-QbbXAiIs9x73cKs&s=10">
+       
+      </div>
+      <div class="price">$29.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://www.arzaan.pk/cdn/shop/files/streampunk_720x.jpg?v=1777103423">
+        
+      </div>
+      <div class="price">$34.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://img.kwcdn.com/product/fancy/e3417529-ce37-4d2f-ac39-443e437ba082.jpg?imageView2/2/w/375/q/50/format/webp">
+        
+      </div>
+      <div class="price">$39.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKujQtGAg1zLqesHJtf4Kq4LAZPKVpsbVQV-Cfs9zgwQ&s">
+        
+      </div>
+      <div class="price">$44.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCLDChI3NSxAk-q_nbQH1q51Xx3pYL34h2l0wAvnKrNQ&s">
+        
+      </div>
+      <div class="price">$49.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK8mKvQqB6k3ea5voSMASO0wSbZfyXFcrA0VUIrCL2uw&s=10">
+       
+      </div>
+      <div class="price">$54.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+  </div>
+
+
+  <!-- Offers  -->
+  <div class="products tab-content m-5" id="offer">
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRKsweNHL2UBFaHpj_r04aNBJ5h0lQ2CYQeliT4TJ7tSs5DvhwsIHSmCmH&s=10">
+        
+      </div>
+      <div class="price"><del class="text-dark">7.99</del> $5.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUJf_eNU_zXTMF8sXjcH2YAQmnl1C0JGfP5eO-YX0Fpeb83TZqGi4C6JUq&s=10">
+        
+      </div>
+      <div class="price"><del class="text-dark">9.99</del> $7.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkBCK06TPsThUZ6MbSMIlFLagi6csXLWWzJ0V3C0gBAr9qnPOy_4bPEBSE&s=10">
+       
+      </div>
+      <div class="price"><del class="text-dark">10.99</del> $9.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1BTKJpTeIwzx2g-mZNxvKZRUuXyHH2WDfcAPp726CARhoWu1gWedJX5I&s=10">
+        
+      </div>
+      <div class="price"><del class="text-dark">15.99</del> $11.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+    <div class="card">
+      <div class="media">
+        <img src="https://ae01.alicdn.com/kf/Sfb3d944e17c94a9e842018acafc4c0ebs.jpg">
+        
+      </div>
+      <div class="price"><del class="text-dark">18.99</del> $14.99</div>
+      <a href="contact.html" class="buy-btn">Buy Now</a>
+    </div>
+
+
+  </div>
+    
+     <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <div class="about-container">
+
+            <div class="about-image">
+                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhxPzSM8-z7U-lSp4egyMsD1Op5dG6ZfeCI2PCj8ELzgMZBLIbBrm63MA&s=10" alt="Eyewear">
+            </div>
+
+             <div class="about-content">
+                 <span class="about-small-title">ABOUT US</span>
+                 <h2>Style Meets <span>Vision</span></h2>
+              <p>
+                 At Tahami Eyewear, we believe glasses are more than
+                 just something you wear. They are a reflection of your
+                 personality, style and confidence.
+              </p>
+
+              <p>
+                Discover modern frames designed to make your everyday
+                look stylish, comfortable and unique.
+              </p>
+
+               <a href="collection.html" class="about-btn">Explore Collection</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+     <section class="about-section" id="why choose">
+
+        <div class="about-container">
+
+            
+            <div class="about-content" style="margin-left: 100px;">
+                
+                <h2>Why Choose <span>Us?</span></h2>
+              <p>
+                 We combine modern design, everyday comfort and quality <br>craftsmanship to bring you eyewear that fits your style.
+              </p>
+              
+              <h5>01 — Premium Quality</h5>
+              <p>Carefully selected frames built for everyday use.</p>
+              <hr class="w-75">
+
+              <h5>02 — Modern Style</h5>
+              <p>Contemporary designs for every personality.</p>
+              <hr class="w-75">
+
+              <h5>03 — Perfect Comfort</h5>
+              <p>Lightweight and comfortable for all-day wear.</p>
+              <hr class="w-75">
+        </div>
+        
+        <div class="about-image">
+              <video autoplay muted loop >
+                <source src="pics/Eyewear_promotional_video_creation_20260915231346.mp4" >
+              </video>  
+        </div>
+    </div>
+     </section>
+ 
+     <!-- Contact  --> 
+    <div class="row">
+        <div class="col mt-5" style="margin-right: 100px;">
+
+            <h1 class="text-center">Get In <span style="color: #B88A16;">Touch</span></h1>
+            <h6 class="text-center fw-bold mt-5"><i>Let’s Find Your Perfect Frame</i></h6>
+            <p class="text-center mt-3 fw-bold">Have a question about our collection?<br> We'd love to hear from you.</p>
+            <span class=" d-block text-center fw-bold mt-3">📍 Karachi, Pakistan</span>
+            <br>
+            <span class=" d-block text-center fw-bold">📧 hello@tahamieyewear.com</span>
+            <br>
+            <span class=" d-block text-center fw-bold">📞 +92 300 1234567</span>
+
+        </div>
+
+        <div class="col mt-5" style="margin-right: 200px;">
+            <h1 class="text-center">Contact <span style="color: #B88A16;">Us</span></h1>
+            
+            <input class="form-control mx-auto mt-4 w-75 fw-bold" type="text" placeholder="Name">
+
+            <input class="form-control mx-auto mt-3 w-75 fw-bold" type="email" placeholder="Email">
+            
+            <select class="form-select form-control mt-3 w-75 mx-auto fw-bold">
+                <option selected disabled>Select Category</option>
+                <option value="">Men</option>
+                <option value="">Women</option>
+                <option value="">Sunglasess</option>
+                <option value="">New Arrival</option>
+            </select>
+
+            <textarea class="form-control mt-3 w-75 mx-auto fw-bold" name="text" id="" placeholder="Messages"></textarea>
+
+            <button class="about-btn" style="margin-left: 80px;">Send Messages</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+
+      <div class="container">
+
+          <div class="row">
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                 
+                <img src="pics/ChatGPT_Image_Sep_9__2026__12_00_04_AM-removebg-preview.png" alt="" style="width: 100px;">
+
+                <h3 class="fw-bold">Tahami <span>Eyewear</span></h3>
+
+                <p class="text-secondary mt-3">
+                    See the world in your style. Discover modern,
+                    comfortable and stylish eyewear made for you.
+                </p>
+
+                <div class="mt-4">
+                    <a href="#" class="text-white me-3 ">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" class="text-white me-3">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" class="text-white me-3">
+                        <i class="bi bi-tiktok"></i>
+                    </a>
+
+                    <a href="#" class="text-white">
+                        <i class="bi bi-pinterest"></i>
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="col-lg-2 col-md-6 mb-4">
+                <h5 class="fw-bold mb-4">Quick Links</h5>
+
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <a href="../home.html" class="text-secondary text-decoration-none">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="../About.html" class="text-secondary text-decoration-none">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="../collection.html" class="text-secondary text-decoration-none">
+                            Collection
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="../contact.html" class="text-secondary text-decoration-none">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5 class="fw-bold mb-4">Collections</h5>
+
+                <ul class="list-unstyled">
+                    <li class="mb-2 text-secondary">New Arrivals</li>
+                    <li class="mb-2 text-secondary">Men's Eyewear</li>
+                    <li class="mb-2 text-secondary">Women's Eyewear</li>
+                    <li class="mb-2 text-secondary">Sunglasses</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <h5 class="fw-bold mb-4">Contact Us</h5>
+
+                <p class="text-secondary">
+                    <i class="bi bi-geo-alt me-2"></i>
+                    Karachi, Pakistan
+                </p>
+
+                <p class="text-secondary">
+                    <i class="bi bi-envelope me-2"></i>
+                    hello@tahamieyewear.com
+                </p>
+
+                <p class="text-secondary">
+                    <i class="bi bi-telephone me-2"></i>
+                    +92 300 1234567
+                </p>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <!-- Copyright -->
+        <div class="text-center pt-2">
+            <p class="text-secondary mb-0">
+                © 2026 Tahami Eyewear. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+
+    </footer>
+
+
+    <script>
+         const popup = document.querySelector(".welcome-overlay");
+const closePopup = document.querySelector("#close-popup");
+
+// Sirf current browser tab/session mein pehli dafa show hoga
+if (sessionStorage.getItem("welcomeShown") !== "true") {
+    popup.style.display = "flex";
+}
+
+// X button se close
+closePopup.addEventListener("change", function () {
+    if (this.checked) {
+        sessionStorage.setItem("welcomeShown", "true");
+        popup.style.display = "none";
+    }
+});
+
+// Explore Collection button ke liye
+function closeWelcome() {
+    sessionStorage.setItem("welcomeShown", "true");
+    popup.style.display = "none";
+}
+
+    const tabButtons = document.querySelectorAll(".tab-btn");
+    const tabContents = document.querySelectorAll(".tab-content");
+
+    tabButtons.forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        const tabName = button.dataset.tab;
+
+        /* Remove active from buttons */
+        tabButtons.forEach(btn => {
+          btn.classList.remove("active");
+        });
+
+        /* Remove active from content */
+        tabContents.forEach(content => {
+          content.classList.remove("active");
+        });
+
+        /* Add active */
+        button.classList.add("active");
+
+        document
+          .getElementById(tabName)
+          .classList.add("active");
+
+      });
+
+    });
+
+    function setupVideos() {
+
+      const mediaBoxes =
+        document.querySelectorAll(".media");
+
+      mediaBoxes.forEach(media => {
+
+        const image = media.querySelector("img");
+const video = media.querySelector("video");
+
+if (!video) return;
+
+media.addEventListener("mouseenter", () => {
+
+    image.style.display = "none";
+    video.style.display = "block";
+
+    video.currentTime = 0;
+    video.play().catch(() => {});
+
+});
+media.addEventListener("mouseleave", () => {
+
+    video.pause();
+    video.currentTime = 0;
+
+    video.style.display = "none";
+    image.style.display = "block";
+
+});
+
+
+        media.addEventListener("mouseleave", () => {
+
+          video.pause();
+
+          video.currentTime = 0;
+
+          video.style.display = "none";
+
+          image.style.display = "block";
+
+        });
+
+      });
+
+    }
+
+
+    setupVideos();
+
+  </script>
+
+  </body>
+  </html>

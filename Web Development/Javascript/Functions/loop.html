@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        // Forward Counting
+        document.write("<h1>Forward Counting</h1>");
+        for (let a = 1; a <= 10  ; a++) {
+            document.write(a + "<br>");
+        }
+        document.write( "<hr>");
+
+        // Backward Counting
+        document.write("<h1>Backward Counting</h1>");
+        for (let b = 10; b >= 1  ; b--) {
+            document.write(b + "<br>");
+        }
+        document.write( "<hr>");
+
+        // Even Counting
+        document.write("<h1>Even Counting</h1>");
+        for (let c = 2; c <= 20  ; c += 2) {
+            document.write(c + "<br>");
+        }
+        document.write( "<hr>");
+
+        // Odd Counting
+        document.write("<h1>Odd Counting</h1>");
+        for (let d = 1; d <= 30  ; d += 2) {
+            document.write(d + "<br>");
+        }
+        document.write( "<hr>");
+
+         // Table
+        document.write("<h1>Table</h1>");
+        for(let e = 1; e <= 10; e++){
+           document.write("5 x" + e + " = " + (5 * e) + "<br>")
+        }
+        document.write( "<hr>");
+
+         // User Table
+        document.write("<h1>User Table</h1>");
+        let user = Number(prompt("Enter You Number"));
+        for(let e = 1; e <= 10; e++){
+           document.write(user + " x" + e + " = " + (user * e) + "<br>")
+        }
+        document.write( "<hr>");
+
+
+
+
+    </script>
+</body>
+</html>

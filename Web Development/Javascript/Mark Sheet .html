@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <style>
+        #div1{
+            margin-top: 30px;
+            text-align: center;
+          } 
+          div{
+            text-align: center;
+          }
+        table tr th{
+            color: white;
+            border: 1px solid rgb(12, 12, 12) ;
+        }
+        table tr td{
+          border: 1px solid;
+        }
+        table{
+            width: 700px;
+            height: 200px;
+            text-align: center;
+            border-collapse: collapse;
+        }
+        button{
+            background-color:rgb(18, 135, 181) ;
+            color: white;
+            border-radius: 10px;
+            width: 130px;
+            height: 40px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center; color: rgb(3, 3, 80);">SOS Technical Training Institute</h1>
+    <h2 style="text-align: center; color: rgb(2, 119, 203);">Student Mark Sheet</h2>
+    <script> 
+        let name =  prompt("Enter Your Name");
+        let father =  prompt("Enter Your Father Name");
+        let roll =  prompt("Enter Your Roll No");
+        let clas =  prompt("Enter Your Class");
+        //Marks
+        let English_Marks = Number( prompt("Enter Your English Marks"));
+        let Math_Marks = Number( prompt("Enter Your Math Marks"));
+        let Urdu_Marks = Number( prompt("Enter Your Urdu Marks"));
+        let Computer_Marks = Number( prompt("Enter Your Computer Marks"));
+        let Science_Marks = Number( prompt("Enter Your Science Marks"));
+        
+        //Total MArks
+        let total = 500;
+       
+        //Obtained Marks
+        let obt_marks =(English_Marks + Math_Marks + Urdu_Marks + Computer_Marks + Science_Marks);
+        
+        // Percentage
+        let Percentage = ((obt_marks/total)*100).toFixed(2);
+
+        let  Grade;
+        if (Percentage >= 80 && Percentage <= 100 ) {
+            Grade = "A+"
+        }
+        else if (Percentage >= 70 && Percentage <= 79) {
+            Grade = "A"
+        }
+        else if (Percentage >= 50 && Percentage <= 69) {
+            Grade = "B"
+        }
+        else if (Percentage >= 35 && Percentage <= 49) {
+            Grade = "C"
+        }
+        else{
+            Grade = ("Fail")
+        }
+        let result;
+        if (Percentage >= 35) {
+            result = "Pass"
+        }
+        else{
+            result = "Fail"
+        }
+        
+        //Prints
+        document.write(`
+
+        <div class="mt-4">
+        <b>Student Name:</b> ${name} <br>
+        <b>Father Name:</b> ${father} <br>
+        <b>Roll No:</b> ${roll} <br>
+        <b>Class:</b> ${clas} <br>
+        </div>
+         
+        <table class="table table-striped w-50 m-auto mt-5">
+        <tr class="bg-primary">
+            <th>Subjects</th>
+            <th>Marks</th>
+        </tr>
+
+        <tr>
+            <td>English</td>
+            <td>${English_Marks}</td>
+        </tr>
+
+        <tr>
+            <td> Math</td>
+            <td>${Math_Marks}</td>
+        </tr>
+
+         <tr>
+            <td>Urdu</td>
+            <td>${Urdu_Marks}</td>
+        </tr>
+
+         <tr>
+            <td> Computer</td>
+            <td>${Computer_Marks}</td>
+        </tr>
+
+        <tr>
+            <td>Science</td>
+            <td>${Science_Marks}</td>
+        </tr>
+
+    </table>
+        
+    <div id="div1" class="mt-4">
+       <b>Total Marks:</b> ${total} <br><br>
+        <b>Obtain Marks:</b> ${obt_marks} <br><br>
+        <b>Percentage:</b> ${Percentage}% <br><br>
+        <b>Grade:</b> ${Grade} <br><br>
+        <b>Result:</b> ${result} <br><br>
+        <button onclick="window.print()"><span>🖨️</span> Print Result</button> <br><br>
+    </div>
+     `);   
+        
+    </script>
+    
+    
+</body>
+</html>

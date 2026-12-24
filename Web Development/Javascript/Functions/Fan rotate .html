@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes fan {
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+        #img1{
+            animation: fan linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49A2FBKWQxvl3t3FRJUISwg5etP1rmnzLv_zwqPSSyeZe8BMx2mgDkeE&s=10" alt="" id="img1"><br>
+    <button onclick="on()">ON</button><br><br>
+    <button onclick="off()">OFF</button><br><br>
+    <button onclick="slow()">Slow</button><br><br>
+    <button onclick="medium()">Medium</button><br><br>
+    <button onclick="fast()">Fast</button><br><br>
+
+    <script>
+       function on() {
+        document.getElementById('img1').style.animationDuration = "4s"
+       }
+       function off() {
+        document.getElementById('img1').style.animationDuration = "0s"
+       }
+       function slow() {
+        document.getElementById('img1').style.animationDuration = "3s"
+       }
+       function medium() {
+        document.getElementById('img1').style.animationDuration = "1.5s"
+       }
+       function fast() {
+        document.getElementById('img1').style.animationDuration = "0.1s"
+       }
+    </script>
+</body>
+</html>

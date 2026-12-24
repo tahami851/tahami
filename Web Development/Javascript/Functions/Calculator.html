@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+#inp {
+    width: 250px;
+    height: 55px;
+    background: #f1f5f9;
+    border: 3px solid #00d4ff;
+    border-radius: 12px;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    color: #1e293b;
+    outline: none;
+    box-shadow: 0 0 15px #00d4ff55;
+}
+
+#main {
+    width: 280px;
+    margin: 0 auto;
+    padding: 15px;
+    background: #1e293b;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px #00000066;
+}
+
+button {
+    width: 55px;
+    height: 50px;
+    margin: 4px 2px;
+    border: none;
+    border-radius: 10px;
+    background: #334155;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #64748b;
+    transform: scale(1.08);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button[onclick="adisplay('*')"],
+button[onclick="adisplay('-')"],
+button[onclick="adisplay('/')"],
+button[onclick="adisplay('+')"] {
+    background: #f59e0b;
+    color: #111827;
+}
+
+button[onclick="clearall()"] {
+    background: #ef4444;
+}
+
+button[onclick="equal()"] {
+    background: #10b981;
+    color: white;
+}
+
+    </style>
+</head>
+<body>
+    
+    <input type="text" id="inp"><br><br>
+    
+
+    <div id="main">
+    <button onclick="adisplay('1')">1</button>
+    <button onclick="adisplay('2')">2</button>
+    <button onclick="adisplay('3')">3</button>
+    <button onclick="adisplay('*')">*</button><br>
+    <button onclick="adisplay('4')">4</button>
+    <button onclick="adisplay('5')">5</button>
+    <button onclick="adisplay('6')">6</button>
+    <button onclick="adisplay('-')">-</button><br>
+    <button onclick="adisplay('7')">7</button>
+    <button onclick="adisplay('8')">8</button>
+    <button onclick="adisplay('9')">9</button>
+    <button onclick="adisplay('/')">/</button><br>
+    <button onclick="adisplay('0')">0</button>
+    <button onclick="clearall()">C</button>
+    <button onclick="equal()">=</button>
+    <button onclick="adisplay('+')">+</button>
+    <button onclick="adisplay('.')">.</button>
+    <button onclick="del()">❌</button>
+    </div>
+
+    <script>
+        let a = document.getElementById('inp');
+        function adisplay(value) {
+            a.value += value;
+        }
+         function clearall() {
+            a.value = "";
+         }
+         function equal() {
+            a.value = eval(a.value);
+         }
+        function del() {
+            a.value = a.value.slice(0 , -1)
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: aqua;
+        }
+        #div1{
+            width: 300px;
+            background-color: rgb(244, 248, 255);
+            margin: 0 auto;
+            border-radius: 20px;
+            text-align: center;
+            padding: 10px;
+            margin-top: 200px;
+            min-height: 200px;
+            max-width: 300px;
+        }
+        #div2{
+            width: 250px;
+            background-color: rgb(242, 250, 118);
+            height: 120px;
+            margin: 0 auto;
+            border-radius: 20px;
+            text-align: center;
+            margin-top: 10px;
+            padding: 5px;
+            
+        }
+        #h{
+            cursor: grab;
+        }
+    </style>
+</head>
+<body>
+    <div id="div1">
+       <h1 style="color: blue;" id="h" onmouseover="document.getElementById('h').style.color = 'red' ">Student Portal</h1>
+
+       <p>Welcome to My Dashboard</p>
+
+       <button style="background-color: blue; color: white;width: 100px;height: 30px; border: none; border-radius: 5px;" id="btn" onclick="
+            let div = document.getElementById('div2');
+
+            if (div.style.display === 'none') {
+                div.style.display = 'block';
+            } else {
+                div.style.display = 'none';
+            }
+        ">View Profile</button>
+
+       <div id="div2" style="display: none;">
+           <h3>Name:Tahami</h3>
+            <h3>Class: WEb</h3>
+            <h3>Age: 17</h3>
+        </div>
+
+    </div>
+
+</body>
+</html>
